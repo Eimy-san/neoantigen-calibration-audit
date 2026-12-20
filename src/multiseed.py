@@ -1,7 +1,7 @@
 """Multi-seed experiment runner for ShiftCalib-Neo.
 
 Runs the core experiment pipeline across multiple random seeds to produce
-mean +/- std error bars for all key metrics (ECE, AUC, P@K).
+mean ± std error bars for all key metrics (ECE, AUC, P@K).
 """
 
 import json
@@ -453,7 +453,7 @@ def run_holdout_seed(seed, datasets, input_dim):
 
 
 def aggregate_results(all_seed_results):
-    """Aggregate metrics across seeds into mean +/- std."""
+    """Aggregate metrics across seeds into mean ± std."""
     cal_names = [
         "raw",
         "TS",
