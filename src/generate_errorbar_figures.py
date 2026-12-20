@@ -64,7 +64,7 @@ COLORS = [
 ]
 
 METRICS = ["ece", "auc", "precision@10", "brier"]
-METRIC_LABELS = ["ECE (down)", "AUC (up)", "Precision@10 (up)", "Brier Score (down)"]
+METRIC_LABELS = ["ECE (↓)", "AUC (↑)", "Precision@10 (↑)", "Brier Score (↓)"]
 
 
 def fig_ece_errorbars():
@@ -102,7 +102,7 @@ def fig_ece_errorbars():
         ax.set_title(model, fontsize=13, fontweight="bold")
         ax.set_xticks(x)
         ax.set_xticklabels(TEST_LABELS, fontsize=9)
-        ax.set_ylabel("ECE (down)" if ax_idx == 0 else "", fontsize=12)
+        ax.set_ylabel("ECE (↓)" if ax_idx == 0 else "", fontsize=12)
         ax.set_ylim(0, 1.05)
         ax.axhline(y=0.05, color="green", linestyle="--", alpha=0.3, linewidth=0.8)
         ax.grid(axis="y", alpha=0.3)
@@ -116,7 +116,7 @@ def fig_ece_errorbars():
 
 
 def fig_ece_summary():
-    """Summary: best calibration method ECE (mean+/-std) vs raw, per test set."""
+    """Summary: best calibration method ECE (mean±std) vs raw, per test set."""
     fig, ax = plt.subplots(figsize=(10, 6))
     x = np.arange(len(TEST_SETS))
     bar_width = 0.25
@@ -167,9 +167,9 @@ def fig_ece_summary():
 
     ax.set_xticks(x)
     ax.set_xticklabels(TEST_LABELS, fontsize=10)
-    ax.set_ylabel("ECE (down)", fontsize=12)
+    ax.set_ylabel("ECE (↓)", fontsize=12)
     ax.set_title(
-        "Raw vs Best Calibration Method ECE (mean +/- std, 5 seeds)",
+        "Raw vs Best Calibration Method ECE (mean ± std, 5 seeds)",
         fontsize=13,
         fontweight="bold",
     )
@@ -197,7 +197,7 @@ def fig_holdout_errorbars():
     panels = [
         (
             "auc",
-            "AUC (up)",
+            "AUC (↑)",
             "AUC under HLA Supertype Hold-out",
             (0, 0.85),
             0.5,
@@ -205,7 +205,7 @@ def fig_holdout_errorbars():
         ),
         (
             "ece",
-            "ECE (down)",
+            "ECE (↓)",
             "ECE under HLA Supertype Hold-out",
             (0, 1.05),
             0.05,
@@ -271,7 +271,7 @@ def fig_holdout_errorbars():
         ax.set_xticks(x)
         ax.set_xticklabels([f"HLA-{st}\nhold-out" for st in holdout_sts], fontsize=10)
         ax.set_ylabel(ylabel, fontsize=12)
-        ax.set_title(f"{title} (mean +/- std, 5 seeds)", fontsize=12, fontweight="bold")
+        ax.set_title(f"{title} (mean ± std, 5 seeds)", fontsize=12, fontweight="bold")
         ax.set_ylim(*ylim)
         ax.axhline(y=baseline, color="red", linestyle="--", alpha=0.4, linewidth=1)
         ax.grid(axis="y", alpha=0.3)
@@ -325,7 +325,7 @@ def fig_auc_summary():
         title = "AUC" if metric == "auc" else "AUPRC"
         ax.set_ylabel(ylabel, fontsize=11)
         ax.set_title(
-            f"{title} across Test Sets (mean +/- std, 5 seeds)",
+            f"{title} across Test Sets (mean ± std, 5 seeds)",
             fontsize=12,
             fontweight="bold",
         )
@@ -342,7 +342,7 @@ def fig_auc_summary():
 
 
 def fig_brier_errorbars():
-    """Brier score bar chart with error bars for MHCflurry."""
+    """Brier score bar chart with error bars for ESM2MLP."""
     fig, ax = plt.subplots(figsize=(12, 5.5))
     bar_width = 0.09
     x = np.arange(len(TEST_SETS))
@@ -374,9 +374,9 @@ def fig_brier_errorbars():
 
     ax.set_xticks(x)
     ax.set_xticklabels(TEST_LABELS, fontsize=10)
-    ax.set_ylabel("Brier Score (down)", fontsize=12)
+    ax.set_ylabel("Brier Score (↓)", fontsize=12)
     ax.set_title(
-        "Brier Score - MHCflurry (mean +/- std, 5 seeds)", fontsize=13, fontweight="bold"
+        "Brier Score — MHCflurry (mean ± std, 5 seeds)", fontsize=13, fontweight="bold"
     )
     ax.legend(bbox_to_anchor=(1.02, 1), loc="upper left", fontsize=8)
     ax.set_ylim(0, 0.5)
