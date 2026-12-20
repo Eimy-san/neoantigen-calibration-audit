@@ -156,7 +156,7 @@ def fig_ece_comparison(data):
 
 
 def fig_reliability_diagrams(data):
-    """Reliability diagrams: one panel per test set, raw vs IsoBBSE vs Oracle."""
+    """Reliability diagrams: 4 panels (one per test set), raw vs IsoBBSE vs Oracle."""
     rel = data["reliability_data"]
     test_names = ["di_test", "itsndb", "itsndb_clean", "itsndb_val", "neovax"]
     methods_to_show = [
@@ -289,7 +289,7 @@ def fig_prevalence_estimation(data):
 
 
 def fig_ece_heatmap(data):
-    """Heatmap: ECE across models x methods x test sets."""
+    """Heatmap: ECE across models × methods × test sets."""
     main = data["main_results"]
     test_names = ["di_test", "itsndb", "itsndb_clean", "itsndb_val", "neovax"]
     models = ["ESM2MLP", "ESM2LR", "MHCflurry"]
@@ -355,7 +355,7 @@ def fig_holdout_ece(data):
     """Bar chart: ECE under supertype holdout for different methods."""
     holdout = data.get("holdout_results", {})
     if not holdout:
-        print("  Skipping fig_holdout_ece - no holdout results")
+        print("  Skipping fig_holdout_ece — no holdout results")
         return
 
     holdout_names = list(holdout.keys())
