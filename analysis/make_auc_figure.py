@@ -9,9 +9,11 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-ROOT = Path(__file__).parent.parent.parent
+ROOT = Path(__file__).resolve().parent.parent
+REV = ROOT / "revised" if (ROOT / "revised").exists() else ROOT
 RES = Path(__file__).parent.parent / "results"
-OUT = ROOT / "revised" / "figures" / "fig_auc_summary.png"
+OUT = REV / "figures" / "fig_auc_summary.png"
+OUT.parent.mkdir(parents=True, exist_ok=True)
 
 TESTS = ["di_test", "itsndb", "itsndb_clean", "itsndb_val", "neovax"]
 LABELS = ["TESLA", "ITSNdb", "ITSNdb-\nClean", "ITSNdb-\nVal", "NeoVax"]

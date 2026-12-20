@@ -13,14 +13,15 @@ import numpy as np
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import f1_score, roc_auc_score
 
-ROOT = Path(__file__).parent.parent.parent
+ROOT = Path(__file__).resolve().parent.parent
+REV = ROOT / "revised" if (ROOT / "revised").exists() else ROOT
 sys.path.insert(0, str(ROOT))
 
 from src.data_loader import load_neovax
 from src.metrics import compute_all_metrics
 
 RES = Path(__file__).parent.parent / "results"
-OUT = ROOT / "revised" / "supp_static_generated.tex"
+OUT = REV / "supp_static_generated.tex"
 TESTS = ["di_test", "itsndb", "itsndb_clean", "itsndb_val", "neovax"]
 LABELS = {
     "di_test": "DI Test",

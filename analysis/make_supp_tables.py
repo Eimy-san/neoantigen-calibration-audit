@@ -10,7 +10,9 @@ from pathlib import Path
 import numpy as np
 from sklearn.metrics import roc_auc_score
 
-OUT = Path(__file__).parent.parent.parent / "revised" / "supp_tables_generated.tex"
+ROOT = Path(__file__).resolve().parent.parent
+REV = ROOT / "revised" if (ROOT / "revised").exists() else ROOT
+OUT = REV / "supp_tables_generated.tex"
 RES = Path(__file__).parent.parent / "results"
 
 

@@ -8,9 +8,10 @@ mean, SD and seed-42 predictions mutually consistent.
 import json
 from pathlib import Path
 
-ROOT = Path(__file__).parent.parent.parent
+ROOT = Path(__file__).resolve().parent.parent
+REV = ROOT / "revised" if (ROOT / "revised").exists() else ROOT
 RES = Path(__file__).parent.parent / "results"
-OUT = ROOT / "revised" / "main_tables_generated.tex"
+OUT = REV / "main_tables_generated.tex"
 
 TESTS = ["di_test", "itsndb", "itsndb_clean", "itsndb_val", "neovax"]
 LABELS = {
