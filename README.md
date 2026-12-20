@@ -1,12 +1,8 @@
 # Calibration and generalization of neoantigen immunogenicity predictors under HLA and cohort shift
 
-Analysis code for the manuscript *Calibration and generalization of neoantigen
-immunogenicity predictors under HLA and cohort shift*.
-
-This repository contains the analysis code and compact summaries. The full
-reproducibility package — derived per-record labels, cached per-sample
-predictions, and complete split manifests — is provided as **Supplementary
-Code S1** with the manuscript.
+Analysis code and compact result summaries for the manuscript *Calibration and
+generalization of neoantigen immunogenicity predictors under HLA and cohort
+shift*.
 
 ## Contents
 
@@ -23,10 +19,19 @@ Code S1** with the manuscript.
 - `expected_outputs.txt` — expected output of `tutorial.py`.
 - `requirements.txt` — pinned dependency versions.
 
-Not included here (provided in Supplementary Code S1): `data/derived_labels.csv`,
-`data/predictions_seed42.json`, `data/holdout_predictions_seed42.json`,
-`data/five_seed_runs.json`, `data/holdout_table.json`,
-`data/holdout_ablation.json`, and the two split manifests.
+## Data
+
+The upstream datasets are public:
+
+- DeepImmuno — https://github.com/frankligy/DeepImmuno
+- ITSNdb — https://github.com/elmerfer/ITSNdb
+- NeoVax (Ott et al., *Nature* 2017) — https://doi.org/10.1038/nature22991 and
+  https://github.com/openvax/ott-wu-2017-data
+
+Large derived artefacts (per-record labels, per-sample predictions and split
+manifests) are not stored in the repository. They are regenerated
+deterministically from the upstream data by the scripts below, using the fixed
+seeds and split definitions in `analysis/`.
 
 ## Environment
 
@@ -36,11 +41,11 @@ numpy, pandas and scikit-learn. The full pipeline additionally uses PyTorch
 
 ## Commands
 
-Copy the Supplementary Code S1 `data/` files into `data/`, then run from the
-repository root so that `src` and `analysis` resolve.
+Run from the repository root so that `src` and `analysis` resolve. Create
+`results/` and `figures/` first; the scripts write there.
 
 ```
-python tutorial.py
+mkdir -p results figures
 python -m analysis.cohort_audit
 python -m analysis.reanalyze
 python -m analysis.peptide_split
@@ -48,6 +53,7 @@ python -m analysis.label_sensitivity
 python -m analysis.make_main_tables
 python -m analysis.make_supp_tables
 python -m analysis.regenerate_figures
+python tutorial.py
 ```
 
 The single-run pipeline is `python -m src.experiment`; the five-seed runner is
@@ -62,12 +68,3 @@ orientation, IsoBBSE gives ECE 0.642, worse than isotonic, and on NeoVax it
 matches a constant baseline (0.147 vs. 0.145). Under HLA-supertype holdout,
 the full model is weak and the held-out one-hot column hurts: zeroing it raises
 B44 AUC from 0.431 to 0.545 (peptide-only 0.621). A3 is the exception.
-
-## Upstream datasets
-
-Upstream files are not redistributed here.
-
-- DeepImmuno — https://github.com/frankligy/DeepImmuno
-- ITSNdb — https://github.com/elmerfer/ITSNdb
-- NeoVax (Ott et al., *Nature* 2017) — https://doi.org/10.1038/nature22991 and
-  https://github.com/openvax/ott-wu-2017-data
