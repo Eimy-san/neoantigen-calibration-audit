@@ -17,6 +17,10 @@ from sklearn.metrics import roc_auc_score, brier_score_loss
 
 HERE = Path(__file__).parent
 
+if not (HERE / "data" / "predictions_seed42.json").exists():
+    import assemble_data
+    assemble_data.main()
+
 
 def ece(y, p, n_bins=15):
     y = np.asarray(y, float)
