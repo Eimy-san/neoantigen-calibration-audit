@@ -1,0 +1,83 @@
+cell                         method           ECE     AUC   Brier
+di_test|ESM2LR               raw            0.479   0.568   0.360
+di_test|ESM2LR               TS             0.466   0.568   0.318
+di_test|ESM2LR               Isotonic       0.451   0.565   0.303
+di_test|ESM2LR               IsoBBSE        0.755   0.565   0.653
+di_test|ESM2LR               ConstantPrev   0.743   0.500   0.615
+di_test|ESM2MLP              raw            0.487   0.579   0.340
+di_test|ESM2MLP              TS             0.483   0.579   0.332
+di_test|ESM2MLP              Isotonic       0.476   0.581   0.324
+di_test|ESM2MLP              IsoBBSE        0.841   0.581   0.781
+di_test|ESM2MLP              ConstantPrev   0.835   0.500   0.760
+di_test|MHCflurry            raw            0.513   0.754   0.335
+di_test|MHCflurry            TS             0.441   0.754   0.256
+di_test|MHCflurry            Isotonic       0.354   0.737   0.189
+di_test|MHCflurry            IsoBBSE        0.469   0.737   0.283
+di_test|MHCflurry            ConstantPrev   0.472   0.500   0.286
+itsndb_clean|ESM2LR          raw            0.291   0.486   0.329
+itsndb_clean|ESM2LR          TS             0.226   0.486   0.295
+itsndb_clean|ESM2LR          Isotonic       0.184   0.476   0.294
+itsndb_clean|ESM2LR          IsoBBSE        0.406   0.476   0.408
+itsndb_clean|ESM2LR          ConstantPrev   0.406   0.500   0.407
+itsndb_clean|ESM2MLP         raw            0.275   0.390   0.330
+itsndb_clean|ESM2MLP         TS             0.257   0.390   0.323
+itsndb_clean|ESM2MLP         Isotonic       0.241   0.403   0.327
+itsndb_clean|ESM2MLP         IsoBBSE        0.408   0.403   0.411
+itsndb_clean|ESM2MLP         ConstantPrev   0.406   0.500   0.407
+itsndb_clean|MHCflurry       raw            0.164   0.519   0.262
+itsndb_clean|MHCflurry       TS             0.072   0.519   0.249
+itsndb_clean|MHCflurry       Isotonic       0.174   0.543   0.271
+itsndb_clean|MHCflurry       IsoBBSE        0.296   0.543   0.330
+itsndb_clean|MHCflurry       ConstantPrev   0.297   0.500   0.331
+itsndb_val|ESM2LR            raw            0.306   0.697   0.207
+itsndb_val|ESM2LR            TS             0.328   0.697   0.195
+itsndb_val|ESM2LR            Isotonic       0.311   0.681   0.186
+itsndb_val|ESM2LR            IsoBBSE        0.107   0.681   0.069
+itsndb_val|ESM2LR            ConstantPrev   0.095   0.500   0.064
+itsndb_val|ESM2MLP           raw            0.334   0.810   0.205
+itsndb_val|ESM2MLP           TS             0.335   0.810   0.203
+itsndb_val|ESM2MLP           Isotonic       0.322   0.815   0.193
+itsndb_val|ESM2MLP           IsoBBSE        0.190   0.815   0.106
+itsndb_val|ESM2MLP           ConstantPrev   0.175   0.500   0.085
+itsndb_val|MHCflurry         raw            0.548   0.472   0.354
+itsndb_val|MHCflurry         TS             0.461   0.472   0.259
+itsndb_val|MHCflurry         Isotonic       0.368   0.574   0.201
+itsndb_val|MHCflurry         IsoBBSE        0.656   0.574   0.489
+itsndb_val|MHCflurry         ConstantPrev   0.662   0.500   0.493
+itsndb|ESM2LR                raw            0.247   0.485   0.304
+itsndb|ESM2LR                TS             0.196   0.485   0.278
+itsndb|ESM2LR                Isotonic       0.156   0.479   0.278
+itsndb|ESM2LR                IsoBBSE        0.343   0.479   0.346
+itsndb|ESM2LR                ConstantPrev   0.342   0.500   0.345
+itsndb|ESM2MLP               raw            0.260   0.372   0.319
+itsndb|ESM2MLP               TS             0.253   0.372   0.313
+itsndb|ESM2MLP               Isotonic       0.251   0.382   0.317
+itsndb|ESM2MLP               IsoBBSE        0.345   0.382   0.348
+itsndb|ESM2MLP               ConstantPrev   0.342   0.500   0.345
+itsndb|MHCflurry             raw            0.137   0.602   0.235
+itsndb|MHCflurry             TS             0.134   0.602   0.245
+itsndb|MHCflurry             Isotonic       0.187   0.618   0.256
+itsndb|MHCflurry             IsoBBSE        0.342   0.618   0.344
+itsndb|MHCflurry             ConstantPrev   0.342   0.500   0.345
+neovax|ESM2LR                raw            0.487   0.449   0.460
+neovax|ESM2LR                TS             0.455   0.449   0.410
+neovax|ESM2LR                Isotonic       0.430   0.450   0.391
+neovax|ESM2LR                IsoBBSE        0.735   0.450   0.692
+neovax|ESM2LR                ConstantPrev   0.730   0.500   0.664
+neovax|ESM2MLP               raw            0.375   0.502   0.318
+neovax|ESM2MLP               TS             0.376   0.502   0.311
+neovax|ESM2MLP               Isotonic       0.365   0.497   0.306
+neovax|ESM2MLP               IsoBBSE        0.546   0.497   0.470
+neovax|ESM2MLP               ConstantPrev   0.516   0.500   0.397
+neovax|MHCflurry             raw            0.306   0.586   0.243
+neovax|MHCflurry             TS             0.337   0.586   0.244
+neovax|MHCflurry             Isotonic       0.211   0.576   0.176
+neovax|MHCflurry             IsoBBSE        0.147   0.576   0.153
+neovax|MHCflurry             ConstantPrev   0.145   0.500   0.152
+
+Holdout ablation (AUC recomputed from per-sample predictions, seed 42)
+supertype     full  zeroed  peptide
+A2           0.448   0.535    0.553
+A3           0.513   0.438    0.435
+B7           0.490   0.541    0.547
+B44          0.428   0.544    0.640

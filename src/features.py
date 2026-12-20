@@ -126,7 +126,7 @@ AMINO_ACIDS = "ACDEFGHIKLMNPQRSTVWY"
 
 
 def encode_peptide_onehot(peptides, max_len=11):
-    """One-hot encode peptide sequences (20 AA x max_len)."""
+    """One-hot encode peptide sequences (20 AA × max_len)."""
     aa_to_idx = {aa: i for i, aa in enumerate(AMINO_ACIDS)}
     mat = np.zeros((len(peptides), max_len, 20), dtype=np.float32)
     for i, pep in enumerate(peptides):
