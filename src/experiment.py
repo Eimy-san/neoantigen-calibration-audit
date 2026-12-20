@@ -1,7 +1,7 @@
 """Experiment runner for ShiftCalib-Neo.
 
-Orchestrates: data loading -> feature extraction -> splits -> baselines ->
-calibration -> metrics -> save results.
+Orchestrates: data loading → feature extraction → splits → baselines →
+calibration → metrics → save results.
 """
 
 import json
@@ -136,7 +136,7 @@ def run_main_experiments():
         f"  Train: {len(train_df)}, ES-val: {len(es_val_df)}, Cal-val: {len(cal_val_df)}"
     )
     for name, (desc, df) in test_sets.items():
-        print(f"  Test [{name}]: {len(df)} - {desc}")
+        print(f"  Test [{name}]: {len(df)} — {desc}")
 
     # --- Build features ---
     print("\n[4] Building feature matrices...")
@@ -458,7 +458,7 @@ def run_main_experiments():
         }
         print(
             f"  {test_name}: raw P@10={uw_pak['alpha_0.0']:.3f}, "
-            f"unc-weighted(a=1)={uw_pak['alpha_1.0']:.3f}, "
+            f"unc-weighted(α=1)={uw_pak['alpha_1.0']:.3f}, "
             f"abstain20%={abstain_20['precision@k']:.3f}"
         )
 
@@ -514,7 +514,7 @@ def run_main_experiments():
 
         m_raw = compute_all_metrics(y_te, p_ho)
 
-        # Peptide-only control (no HLA one-hot) - tests whether the unseen
+        # Peptide-only control (no HLA one-hot) — tests whether the unseen
         # supertype's one-hot dimension helps or hurts on held-out supertypes.
         pep_dim = X_tr.shape[1] - 11
         X_tr_pep = _build_peptide_only_features(train_ho)
