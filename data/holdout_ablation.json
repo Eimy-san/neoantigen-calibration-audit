@@ -1,0 +1,114 @@
+{
+  "A2": {
+    "n_test": 3637,
+    "n_pos": 1953,
+    "n_train": 4430,
+    "n_cal": 390,
+    "n_overlap_train_peptides": 103,
+    "n_overlap_val_peptides": 21,
+    "variants": {
+      "full": {
+        "raw": 0.4654344737920709,
+        "TS": 0.4654344737920709,
+        "Isotonic": 0.500933730067513,
+        "ConstantEst": 0.5
+      },
+      "zeroed": {
+        "raw": 0.5486453327787325,
+        "TS": 0.5486453327787325,
+        "Isotonic": 0.5445000869604347,
+        "ConstantEst": 0.5
+      },
+      "peptide_only": {
+        "raw": 0.5606613797154752,
+        "TS": 0.5606613797154752,
+        "Isotonic": 0.5567939512024258,
+        "ConstantEst": 0.5
+      }
+    }
+  },
+  "A3": {
+    "n_test": 476,
+    "n_pos": 340,
+    "n_train": 7170,
+    "n_cal": 633,
+    "n_overlap_train_peptides": 50,
+    "n_overlap_val_peptides": 10,
+    "variants": {
+      "full": {
+        "raw": 0.5324221453287198,
+        "TS": 0.5324221453287198,
+        "Isotonic": 0.5053265570934256,
+        "ConstantEst": 0.5
+      },
+      "zeroed": {
+        "raw": 0.44598183391003465,
+        "TS": 0.44598183391003465,
+        "Isotonic": 0.44275951557093424,
+        "ConstantEst": 0.5
+      },
+      "peptide_only": {
+        "raw": 0.43630190311418693,
+        "TS": 0.43630190311418693,
+        "Isotonic": 0.43501946366782007,
+        "ConstantEst": 0.5
+      }
+    }
+  },
+  "B7": {
+    "n_test": 877,
+    "n_pos": 485,
+    "n_train": 6817,
+    "n_cal": 604,
+    "n_overlap_train_peptides": 62,
+    "n_overlap_val_peptides": 8,
+    "variants": {
+      "full": {
+        "raw": 0.5066557963391541,
+        "TS": 0.5066557963391541,
+        "Isotonic": 0.5012839259415106,
+        "ConstantEst": 0.5
+      },
+      "zeroed": {
+        "raw": 0.5625368188512517,
+        "TS": 0.5625368188512517,
+        "Isotonic": 0.5589427729854828,
+        "ConstantEst": 0.5
+      },
+      "peptide_only": {
+        "raw": 0.5800310330317695,
+        "TS": 0.5800310330317695,
+        "Isotonic": 0.576129286766253,
+        "ConstantEst": 0.5
+      }
+    }
+  },
+  "B44": {
+    "n_test": 1049,
+    "n_pos": 166,
+    "n_train": 6719,
+    "n_cal": 594,
+    "n_overlap_train_peptides": 14,
+    "n_overlap_val_peptides": 2,
+    "variants": {
+      "full": {
+        "raw": 0.4311540613188883,
+        "TS": 0.4311540613188883,
+        "Isotonic": 0.4831243433530271,
+        "ConstantEst": 0.5
+      },
+      "zeroed": {
+        "raw": 0.5450565569185006,
+        "TS": 0.5450565569185006,
+        "Isotonic": 0.5451902741202637,
+        "ConstantEst": 0.5
+      },
+      "peptide_only": {
+        "raw": 0.6210038341360914,
+        "TS": 0.6210038341360914,
+        "Isotonic": 0.620600635838939,
+        "ConstantEst": 0.5
+      }
+    }
+  }
+}
